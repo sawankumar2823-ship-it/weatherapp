@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather-container {
+    background: peachpuff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 10px 5px 5px peru;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+}
+@media (hover: hover) {
+    .tilt:hover {
+        transform: perspective(1000px) rotateX(6deg) rotateY(-6deg) scale(1.03);
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+    }
+}
+
+button {
+    padding: 8px 15px;
+    border-color: cyan;
+    box-shadow: 10px 5px 5px orangered;
+    border-style: solid;
+    border-width: 2px;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 15px;
+}
